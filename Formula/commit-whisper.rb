@@ -3,8 +3,8 @@
 class CommitWhisper < Formula
   desc "Deterministic git history analysis with a grounded, BYOK AI narrative"
   homepage "https://github.com/georgiosnikitas/commit-whisper"
-  url "https://registry.npmjs.org/commit-whisper/-/commit-whisper-1.1.7.tgz"
-  sha256 "d24071586b0249aed3f6815b3f14b58cc77f6980d4c9c13ae665e85f69507423"
+  url "https://registry.npmjs.org/commit-whisper/-/commit-whisper-1.1.10.tgz"
+  sha256 "1743fdde5a2516370ea4acdd77bbb1b24d5cb883479c0be19622d730b1c07a99"
   license "MIT"
 
   depends_on "node"
